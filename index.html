@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>The Granee · Houston — Private Residences</title>
+  <meta name="description" content="Explore The Granee in Houston — newly built architectural residences, skyline penthouse living, twilight rooftop infinity pool, and private floorplan folios." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Libre+Franklin:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./world.css" />
+</head>
+<body>
+  <main id="stage" data-scene="exterior" data-arriving>
+    <div id="camera">
+      <div id="frame">
+        <div id="screen" aria-hidden="true"></div>
+        <div id="layer"></div>
+      </div>
+    </div>
+    <div id="titles">
+      <p>Houston · Now Leasing</p>
+      <h1>The Granee</h1>
+    </div>
+    <div id="caption" hidden aria-live="polite"></div>
+    <button id="back" hidden type="button" aria-label="Go back">← Outside</button>
+    <button id="view-all" hidden type="button">View all 5</button>
+    <button id="skip" hidden type="button">Skip</button>
+    <div id="guide" hidden></div>
+    <button id="mark" type="button" aria-label="Open residence directory">TG</button>
+    <dialog id="directory" aria-label="Residence Directory">
+      <button id="close-dir" type="button" aria-label="Close directory">×</button>
+      <p class="dir-eyebrow">The Granee · Houston</p>
+      <h2 class="dir-title">Private Tour</h2>
+      <nav class="dir-nav" id="dir-nav">
+        <button type="button" data-goto="exterior"><span>01</span>Exterior Arrival</button>
+        <button type="button" data-goto="lobby"><span>02</span>Grand Lobby</button>
+        <button type="button" data-goto="penthouse"><span>03</span>The Penthouse</button>
+        <button type="button" data-goto="rooftop"><span>04</span>The Rooftop</button>
+        <button type="button" data-goto="floorplans"><span>05</span>Floorplans &amp; Finishes</button>
+      </nav>
+      <div class="dir-tour">
+        <p class="dir-eyebrow">Private Leasing Gallery</p>
+        <p class="dir-note">By private appointment, Monday through Sunday, 9 AM – 7 PM CST.</p>
+        <button type="button" class="dir-cta" id="open-tour-btn">Request a private showing</button>
+      </div>
+      <footer class="dir-foot">
+        <a href="./walkthrough/">Lease-Up Strategy Walkthrough →</a>
+      </footer>
+    </dialog>
+    <dialog id="drawer" aria-label="All 5 Floorplans">
+      <button id="close-drawer" type="button" aria-label="Close floorplan index">×</button>
+      <p class="dir-eyebrow">Architectural Folios</p>
+      <h2 class="dir-title">Residences</h2>
+      <div id="drawer-grid" class="drawer-grid"></div>
+    </dialog>
+    <dialog id="tour-modal" aria-label="Schedule Private Showing">
+      <button id="close-tour" type="button" aria-label="Close form">×</button>
+      <p class="dir-eyebrow">The Granee · Houston</p>
+      <h2 class="dir-title">Private Showing</h2>
+      <form id="tour-form" class="tour-form">
+        <label><span>Full Name</span><input type="text" name="name" required placeholder="Jordan Ellis" autocomplete="name" /></label>
+        <label><span>Email</span><input type="email" name="email" required placeholder="jordan@example.com" autocomplete="email" /></label>
+        <label><span>Preferred Residence</span><select name="residence" id="tour-residence">
+          <option value="The Studio · A1 ($1,950/mo)">The Studio · A1 — 615 sq ft ($1,950/mo)</option>
+          <option value="1BR Corner · B2 ($2,680/mo)">1BR Corner · B2 — 890 sq ft ($2,680/mo)</option>
+          <option value="2BR Skyline · C1 ($3,850/mo)">2BR Skyline · C1 — 1,340 sq ft ($3,850/mo)</option>
+          <option value="2BR + Den · C4 ($4,450/mo)">2BR + Den · C4 — 1,620 sq ft ($4,450/mo)</option>
+          <option value="The Penthouse · PH1 ($8,900/mo)">The Penthouse · PH1 — 2,840 sq ft ($8,900/mo)</option>
+        </select></label>
+        <label><span>Preferred Move-In</span><input type="text" name="movein" placeholder="Next 30–60 days" /></label>
+        <button type="submit" class="dir-cta">Confirm Private Appointment</button>
+        <p id="tour-confirm" class="tour-confirm" hidden>Appointment request registered. Our Houston leasing concierge will confirm your private showing time shortly.</p>
+      </form>
+    </dialog>
+  </main>
+  <script src="./world.js" defer></script>
+</body>
+</html>

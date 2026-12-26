@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>90-Day Lease-Up Engine — Prepared for Cameron Paktinat · Gil Marketing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Libre+Franklin:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0c0a08;
+      --paper: #120f0c;
+      --ink: #f5ede0;
+      --muted: #b8aa96;
+      --gold: #ddc091;
+      --rule: rgba(221, 192, 145, 0.2);
+      --serif: "Cormorant Garamond", Georgia, serif;
+      --sans: "Libre Franklin", -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); font: 400 15px/1.68 var(--sans); -webkit-font-smoothing: antialiased; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 clamp(22px, 5vw, 56px); }
+
+    header { border-bottom: 1px solid var(--rule); padding: 26px 0; }
+    .nav { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; }
+    .brand { font: 500 12px var(--sans); letter-spacing: 0.24em; text-transform: uppercase; color: var(--gold); }
+    .nav-links { display: flex; gap: 28px; font: 400 12px var(--sans); letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+    .nav-links a { border-bottom: 1px solid transparent; padding-bottom: 3px; }
+    .nav-links a:hover { color: var(--ink); border-bottom-color: var(--gold); }
+
+    .hero { padding: clamp(56px, 9vw, 112px) 0 clamp(44px, 7vw, 84px); border-bottom: 1px solid var(--rule); }
+    .eyebrow { font: 500 11px/1.4 var(--sans); letter-spacing: 0.26em; text-transform: uppercase; color: var(--gold); margin: 0 0 18px; }
+    h1 { font: 500 clamp(42px, 6.2vw, 76px)/0.98 var(--serif); letter-spacing: -0.02em; margin: 0 0 24px; max-width: 15ch; color: #fff8ed; }
+    .lead { font: 300 clamp(17px, 2vw, 21px)/1.55 var(--sans); color: var(--muted); max-width: 62ch; margin: 0 0 36px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 32px; align-items: center; }
+    .link-ul { font: 500 12.5px var(--sans); letter-spacing: 0.14em; text-transform: uppercase; color: #fff8eb; border-bottom: 1px solid var(--gold); padding: 6px 0 4px; }
+    .link-ul:hover { color: var(--gold); }
+    .link-muted { font: 400 12.5px var(--sans); letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid rgba(255,255,255,0.22); padding: 6px 0 4px; }
+    .link-muted:hover { color: var(--ink); border-bottom-color: var(--gold); }
+
+    .plate-strip { padding: 48px 0; border-bottom: 1px solid var(--rule); display: grid; grid-template-columns: 1.45fr 1fr; gap: 28px; align-items: end; }
+    .plate-strip img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; border: 1px solid var(--rule); }
+    .plate-caption { padding-bottom: 4px; }
+    .plate-caption h2 { font: 500 clamp(28px, 3.2vw, 40px)/1.06 var(--serif); margin: 0 0 12px; color: #fff7ea; }
+    .plate-caption p { margin: 0 0 18px; color: var(--muted); font-size: 14.5px; }
+
+    section { padding: clamp(54px, 7vw, 88px) 0; border-bottom: 1px solid var(--rule); }
+    h2.sec-title { font: 500 clamp(32px, 4.2vw, 52px)/1.02 var(--serif); letter-spacing: -0.015em; margin: 0 0 16px; color: #fff7ea; }
+    .sec-intro { color: var(--muted); max-width: 64ch; margin: 0 0 42px; font-size: 15.5px; }
+
+    .pillars { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 36px; border-top: 1px solid var(--rule); padding-top: 32px; }
+    .pillar-num { font: 500 11px var(--sans); letter-spacing: 0.22em; color: var(--gold); margin-bottom: 12px; }
+    .pillar h3 { font: 500 28px/1.1 var(--serif); margin: 0 0 12px; color: #fff8ed; }
+    .pillar p { margin: 0 0 14px; color: var(--muted); font-size: 14px; }
+    .pillar ul { list-style: none; padding: 14px 0 0; margin: 0; border-top: 1px solid rgba(221, 192, 145, 0.14); display: grid; gap: 8px; font-size: 13.5px; color: #e5d8c5; }
+
+    .roadmap { border-top: 1px solid var(--rule); }
+    .road-row { display: grid; grid-template-columns: 160px 260px 1fr; gap: 28px; padding: 26px 0; border-bottom: 1px solid rgba(221, 192, 145, 0.14); align-items: baseline; }
+    .road-phase { font: 500 11px var(--sans); letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); }
+    .road-name { font: 500 26px/1.12 var(--serif); color: #fff8ed; }
+    .road-desc { color: var(--muted); font-size: 14.5px; margin: 0; }
+
+    .model-grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: 48px; align-items: start; border-top: 1px solid var(--rule); padding-top: 32px; }
+    .sliders { display: grid; gap: 22px; }
+    .slider-row { display: grid; gap: 8px; }
+    .slider-head { display: flex; justify-content: space-between; align-items: baseline; }
+    .slider-head label { font: 500 11px var(--sans); letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); }
+    .slider-head output { font: 500 24px var(--serif); color: #fff8ec; }
+    input[type="range"] { width: 100%; accent-color: var(--gold); cursor: pointer; }
+
+    .metrics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 36px; border-left: 1px solid var(--rule); padding-left: 40px; }
+    .metric { padding-bottom: 18px; border-bottom: 1px solid rgba(221, 192, 145, 0.14); }
+    .metric .k { font: 500 10.5px var(--sans); letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 8px; }
+    .metric .v { font: 500 clamp(30px, 3.6vw, 44px)/1.0 var(--serif); color: #fff8ed; margin-bottom: 6px; }
+    .metric .s { font-size: 12.5px; color: var(--muted); }
+
+    .closing { padding: clamp(56px, 8vw, 96px) 0; display: grid; grid-template-columns: 1.3fr 1fr; gap: 40px; align-items: end; }
+    .closing h2 { font: 500 clamp(34px, 4.4vw, 56px)/1.0 var(--serif); margin: 0 0 16px; color: #fff8ed; }
+    .closing p { color: var(--muted); margin: 0; max-width: 54ch; }
+    .closing-meta { border-left: 1px solid var(--rule); padding-left: 32px; display: grid; gap: 14px; }
+    .closing-meta .k { font: 500 10.5px var(--sans); letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); }
+    .closing-meta .v { font: 500 22px var(--serif); color: #fff8ec; }
+
+    @media (max-width: 860px) {
+      .plate-strip, .pillars, .model-grid, .closing { grid-template-columns: 1fr; }
+      .road-row { grid-template-columns: 1fr; gap: 8px; }
+      .metrics, .closing-meta { border-left: 0; padding-left: 0; border-top: 1px solid var(--rule); padding-top: 28px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="brand">Gil Marketing · Houston Lease-Up Strategy</div>
+      <nav class="nav-links">
+        <a href="../">Live 3D Tour</a>
+        <a href="#engine">The Engine</a>
+        <a href="#roadmap">90-Day Plan</a>
+        <a href="#economics">Lease-Up Model</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <p class="eyebrow">Prepared Exclusively for Cameron Paktinat · Houston</p>
+      <h1>Fill Every Unit Without Giving Away Two Months Free.</h1>
+      <p class="lead">Newly built luxury residences lose their margin on listing aggregators that train renters to shop by concessions. This is the full-stack paid acquisition, interactive 3D tour, and automated email/SMS compounding system Gil Marketing builds to stabilize your Houston property directly.</p>
+      <div class="hero-actions">
+        <a class="link-ul" href="../">Open Interactive 3D Building Tour →</a>
+        <a class="link-muted" href="#economics">Model Your 90-Day Lease-Up</a>
+      </div>
+    </section>
+
+    <div class="plate-strip">
+      <a href="../" aria-label="Launch The Granee 3D Experience">
+        <img src="../assets/desktop/exterior.jpg" alt="The Granee Houston Twilight Arrival" />
+      </a>
+      <div class="plate-caption">
+        <p class="eyebrow">00 · The Prospect Experience</p>
+        <h2>A Consumer World, Not a Brochure.</h2>
+        <p>Every paid click lands inside a filmed, photoreal walkthrough of your building—twilight arrival, grand lobby, living skyline penthouse, rooftop infinity pool, and tactile floorplan folios—before a prospect ever compares you on an ILS directory.</p>
+        <a class="link-ul" href="../">Explore All 5 Rooms Live →</a>
+      </div>
+    </div>
+
+    <section id="engine">
+      <p class="eyebrow">01 · Compounding Lease-Up Architecture</p>
+      <h2 class="sec-title">What Happens After the Click Wins the Lease.</h2>
+      <p class="sec-intro">Running ads to a generic "Contact Us" form burns budget on unqualified inquiries. We connect hyper-local paid acquisition directly to an immersive interactive tour and automated email/SMS sequences that convert interest into booked tours and signed 12-month leases.</p>
+
+      <div class="pillars">
+        <div class="pillar">
+          <div class="pillar-num">STAGE 01 · ACQUISITION</div>
+          <h3>Hyper-Local Paid Media</h3>
+          <p>Geo-fenced Meta, Google Search, and TikTok campaigns targeting high-income Houston movers, corporate relocations, and lease-expiration windows.</p>
+          <ul>
+            <li>— Architectural twilight motion creative (zero stock photos)</li>
+            <li>— Floorplan-specific ad sets by monthly rent tier</li>
+            <li>— High-intent Houston neighborhood &amp; medical/energy corridor search capture</li>
+          </ul>
+        </div>
+
+        <div class="pillar">
+          <div class="pillar-num">STAGE 02 · IMMERSION</div>
+          <h3>Interactive 3D Tour Landing</h3>
+          <p>Instead of dumping ad traffic onto a static PDF grid, prospects step inside the building on desktop or mobile and self-qualify by floorplan.</p>
+          <ul>
+            <li>— Living video rooms (Penthouse &amp; Rooftop) that sell the lifestyle at blue hour</li>
+            <li>— Interactive Floorplan &amp; Finish folios with transparent pricing</li>
+            <li>— Instant private showing capture tied to the exact unit inspected</li>
+          </ul>
+        </div>
+
+        <div class="pillar">
+          <div class="pillar-num">STAGE 03 · COMPOUNDING</div>
+          <h3>Automated Email &amp; SMS Flows</h3>
+          <p>Most leasing teams lose 60%+ of leads between first click and signed lease. Our automated lifecycle flows work 24/7 so no qualified renter goes cold.</p>
+          <ul>
+            <li>— 60-second instant SMS + email tour confirmation &amp; calendar lock</li>
+            <li>— 14-day architectural &amp; neighborhood nurture for 30–60 day movers</li>
+            <li>— Automated no-show recovery &amp; post-tour lease-signing follow-up</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="roadmap">
+      <p class="eyebrow">02 · 90-Day Stabilization Roadmap</p>
+      <h2 class="sec-title">From First Impression to Stabilized Occupancy.</h2>
+      <div class="roadmap">
+        <div class="road-row">
+          <div class="road-phase">Days 01 – 30</div>
+          <div class="road-name">Foundation &amp; Launch</div>
+          <p class="road-desc">Customize the interactive 3D world with your exact building name, real photography/floorplans, and leasing calendar. Launch Meta, Google Search, and TikTok acquisition campaigns alongside automated instant-response SMS and 14-day email nurture flows.</p>
+        </div>
+        <div class="road-row">
+          <div class="road-phase">Days 31 – 60</div>
+          <div class="road-name">Tour Velocity &amp; Optimization</div>
+          <p class="road-desc">Shift budget into top-converting floorplan creatives and Houston relocation segments. Deploy retargeting sequences showcasing rooftop twilight lifestyle and remaining unit scarcity to lift show-to-lease conversion.</p>
+        </div>
+        <div class="road-row">
+          <div class="road-phase">Days 61 – 90</div>
+          <div class="road-name">Full Stabilization &amp; Retention</div>
+          <p class="road-desc">Scale winning campaigns to fill remaining 2BR and Penthouse inventory, build a permanent waitlist database for future turnover, and transition into resident referral &amp; renewal email automation so occupancy stays above 95% without ILS dependency.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="economics">
+      <p class="eyebrow">03 · Interactive Lease-Up Model</p>
+      <h2 class="sec-title">Project Your Direct Lease-Up Economics.</h2>
+      <p class="sec-intro">Adjust the sliders to match your building's unit count, average monthly rent, and monthly acquisition budget to model direct tour velocity and annualized gross rent unlocked.</p>
+
+      <div class="model-grid">
+        <div class="sliders">
+          <div class="slider-row">
+            <div class="slider-head"><label for="in-units">Target Units to Lease</label><output id="out-units">60 units</output></div>
+            <input id="in-units" type="range" min="12" max="240" step="4" value="60" />
+          </div>
+          <div class="slider-row">
+            <div class="slider-head"><label for="in-rent">Average Monthly Rent</label><output id="out-rent">$2,850</output></div>
+            <input id="in-rent" type="range" min="1600" max="6000" step="50" value="2850" />
+          </div>
+          <div class="slider-row">
+            <div class="slider-head"><label for="in-spend">Monthly Paid Media Budget</label><output id="out-spend">$6,500</output></div>
+            <input id="in-spend" type="range" min="2000" max="20000" step="500" value="6500" />
+          </div>
+          <div class="slider-row">
+            <div class="slider-head"><label for="in-close">Tour-to-Lease Conversion</label><output id="out-close">32%</output></div>
+            <input id="in-close" type="range" min="15" max="50" step="1" value="32" />
+          </div>
+        </div>
+
+        <div class="metrics">
+          <div class="metric">
+            <div class="k">Projected Monthly Tours</div>
+            <div class="v" id="m-tours">48</div>
+            <div class="s">Direct qualified showings via 3D tour + SMS/email flows</div>
+          </div>
+          <div class="metric">
+            <div class="k">Projected Leases / Month</div>
+            <div class="v" id="m-leases">15</div>
+            <div class="s">Signed 12-month leases without 2-month ILS concessions</div>
+          </div>
+          <div class="metric">
+            <div class="k">Est. Stabilization Window</div>
+            <div class="v" id="m-months">4.0 mo</div>
+            <div class="s">Time to reach full target occupancy at modeled pace</div>
+          </div>
+          <div class="metric">
+            <div class="k">Annualized Gross Rent</div>
+            <div class="v" id="m-gross">$2.05M</div>
+            <div class="s">12-month rent roll unlocked across target units</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing">
+      <div>
+        <p class="eyebrow">Next Step · Private Zoom Walkthrough</p>
+        <h2>Ready to Adapt This to Your Exact Houston Building.</h2>
+        <p>On our Zoom call, we will plug in your real unit mix, target rents, and move-in timeline—and map out the exact 90-day paid acquisition and email/SMS lease-up calendar to stabilize your property fast.</p>
+      </div>
+      <div class="closing-meta">
+        <div>
+          <div class="k">Prepared By</div>
+          <div class="v">Brandon Gil · Gil Marketing</div>
+        </div>
+        <div>
+          <div class="k">Direct Contact</div>
+          <div class="v"><a href="mailto:brandon@gil.marketing">brandon@gil.marketing</a></div>
+        </div>
+        <div>
+          <a class="link-ul" href="../">Return to Interactive 3D Tour →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      var inUnits = document.getElementById("in-units");
+      var inRent = document.getElementById("in-rent");
+      var inSpend = document.getElementById("in-spend");
+      var inClose = document.getElementById("in-close");
+
+      function fmtMoney(n) {
+        if (n >= 1000000) return "$" + (n / 1000000).toFixed(2) + "M";
+        return "$" + Math.round(n).toLocaleString();
+      }
+
+      function recalc() {
+        var units = Number(inUnits.value);
+        var rent = Number(inRent.value);
+        var spend = Number(inSpend.value);
+        var close = Number(inClose.value) / 100;
+
+        document.getElementById("out-units").textContent = units + " units";
+        document.getElementById("out-rent").textContent = "$" + rent.toLocaleString();
+        document.getElementById("out-spend").textContent = "$" + spend.toLocaleString();
+        document.getElementById("out-close").textContent = Math.round(close * 100) + "%";
+
+        var costPerTour = 135;
+        var tours = Math.max(8, Math.round(spend / costPerTour));
+        var leases = Math.max(2, Math.round(tours * close));
+        var months = (units / leases).toFixed(1);
+        var gross = units * rent * 12;
+
+        document.getElementById("m-tours").textContent = String(tours);
+        document.getElementById("m-leases").textContent = String(leases);
+        document.getElementById("m-months").textContent = months + " mo";
+        document.getElementById("m-gross").textContent = fmtMoney(gross);
+      }
+
+      [inUnits, inRent, inSpend, inClose].forEach(function (el) { el.addEventListener("input", recalc); });
+      recalc();
+    })();
+  </script>
+</body>
+</html>
